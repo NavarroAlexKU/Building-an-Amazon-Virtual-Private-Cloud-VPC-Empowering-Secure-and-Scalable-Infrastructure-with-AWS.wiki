@@ -172,3 +172,18 @@ This script is run the first time the instance is launched. It installs a web se
 ![ScreenShot](https://github.com/NavarroAlexKU/Building-an-Amazon-Virtual-Private-Cloud-VPC-Empowering-Secure-and-Scalable-Infrastructure-with-AWS/blob/main/image-11.png?raw=true)
 
 ### Create a Security Group for the Database Server:
+Now that the private subnets are configured, you secure the types of traffic that can access the MySQL database. I need to create a security group to only allow MySQL traffic from my Web server.
+
+* Navigate to Security Group in VPC console
+* Click Create Security Group
+* Name = Database
+* Description = My DB Security Group
+* Choose My VPC
+* Inbound
+    - Add Rule
+    - Type = MySQL/Aurora
+    - Custom = Paste Security Group ID from Web Server SG
+
+This allows the web server to communicate with the database.
+
+![ScreenShot](https://github.com/NavarroAlexKU/Building-an-Amazon-Virtual-Private-Cloud-VPC-Empowering-Secure-and-Scalable-Infrastructure-with-AWS/blob/main/image-12.png?raw=true)
