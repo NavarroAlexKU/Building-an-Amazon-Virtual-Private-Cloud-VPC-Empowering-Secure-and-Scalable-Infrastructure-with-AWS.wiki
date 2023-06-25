@@ -72,4 +72,4 @@ An Internet gateway serves two purposes: to provide a target in your VPC route t
 
 This attaches the Internet gateway to the VPC. Even though I created an Internet gateway and attached it to my VPC, you still have to tell instances within your public subnet how to get to the Internet.
 
-![Alt text](image-4.png)
+![ScreenShot](https://github.com/NavarroAlexKU/Building-an-Amazon-Virtual-Private-Cloud-VPC-Empowering-Secure-and-Scalable-Infrastructure-with-AWS/blob/main/image-4.png?raw=true)
