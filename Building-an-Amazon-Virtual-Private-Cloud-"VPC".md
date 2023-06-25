@@ -148,3 +148,25 @@ This script is run the first time the instance is launched. It installs a web se
 * View All Instances
 
 ![ScreenShot](https://github.com/NavarroAlexKU/Building-an-Amazon-Virtual-Private-Cloud-VPC-Empowering-Secure-and-Scalable-Infrastructure-with-AWS/blob/main/image-9.png?raw=true)
+
+### Create Private Subnet 1:
+* Go to VPC console
+* Click Subnets ---> Create Subnet
+* VPC = My VPC
+* Subnet Name
+* Select First AZ
+* IPv4 CIDR = 10.0.2.0/24
+* Create Subnet
+
+![ScreenShot](https://github.com/NavarroAlexKU/Building-an-Amazon-Virtual-Private-Cloud-VPC-Empowering-Secure-and-Scalable-Infrastructure-with-AWS/blob/main/image-10.png?raw=true)
+
+### Create Private Subnet 2:
+* Go to VPC console
+* Click Subnets ---> Create Subnet
+* VPC = My VPC
+* Subnet Name 2
+* Select Second AZ
+* IPv4 CIDR = 10.0.3.0/24
+* Create Subnet
+
+![ScreenShot](https://github.com/NavarroAlexKU/Building-an-Amazon-Virtual-Private-Cloud-VPC-Empowering-Secure-and-Scalable-Infrastructure-with-AWS/blob/main/image-11.png?raw=true)
