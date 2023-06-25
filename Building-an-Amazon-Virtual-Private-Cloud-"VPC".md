@@ -187,3 +187,19 @@ Now that the private subnets are configured, you secure the types of traffic tha
 This allows the web server to communicate with the database.
 
 ![ScreenShot](https://github.com/NavarroAlexKU/Building-an-Amazon-Virtual-Private-Cloud-VPC-Empowering-Secure-and-Scalable-Infrastructure-with-AWS/blob/main/image-12.png?raw=true)
+
+### Create a Database Subnet Group:
+Amazon RDS instances require a database subnet group. A DB subnet group is a collection of subnets (typically private) that you create in a VPC and that you then designate for your DB instances. Each DB subnet group should have subnets in at least two Availability Zones in a given region. When creating a DB instance in a VPC, you must select a DB subnet group.
+
+* Go to RDS management console
+* Subnet groups
+* Create DB Subnet Group
+* Name = My Subnet Group
+* Description = My Subnet Group
+* VPC = My VPC
+* Add Subnets:
+    - Select first and second AZ on the list
+* Choose your CDIR blocks
+* Create Subnet
+
+![ScreenShot](https://github.com/NavarroAlexKU/Building-an-Amazon-Virtual-Private-Cloud-VPC-Empowering-Secure-and-Scalable-Infrastructure-with-AWS/blob/main/image-13.png?raw=true)
